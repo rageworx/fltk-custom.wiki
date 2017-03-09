@@ -7,3 +7,6 @@
 
 * Supporting some unreachable member as like scroll bar box type, colors.
 * Fixed some uncommon features - fixed color (FL_GREY) box in between of scrolls in Fl_Text_Display(Editor also).
+* More scheme ! 
+  1. Currently done for "flat".
+  1. May more schemes comes up !
