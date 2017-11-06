@@ -4,7 +4,7 @@
 * This is a clone of FLTK-1.3.4-2.
 * Customized for supporting more functions, some different designs.
 * Supporting Visual Studio 2015 project
-* Better comaptiblility for Windows.
+* Better comaptiblility for Windows and Mac OS X.
 
 ## What is difference from FLTK 1.3.4 ?
 
