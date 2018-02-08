@@ -19,4 +19,4 @@
 * Visual Studio 6.0 ( not recommended ! ) to 2015. See folders in 'ide'
 
 ## Helpful pages
-* [How to configure FLTK in M-SYS ?](configure_msys)
+* [How to configure FLTK in M-SYS ?](How-to-configure-fltk-1.3.4-2-ts-in-msys-%3F)
