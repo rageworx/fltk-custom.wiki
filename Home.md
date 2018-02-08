@@ -17,3 +17,6 @@
 * almost of gcc include MinGW-W64.
 * llvm-gcc for MacOSX ( you can avoid HPC-GCC by using llvm-gcc )
 * Visual Studio 6.0 ( not recommended ! ) to 2015. See folders in 'ide'
+
+## Helpful pages
+* [How to configure FLTK in M-SYS ?](configure_msys)
