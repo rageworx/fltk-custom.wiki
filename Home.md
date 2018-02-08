@@ -21,3 +21,4 @@
 ## Helpful pages
 * [How to configure FLTK in M-SYS ?](How-to-configure-fltk-1.3.4-2-ts-in-msys-%3F)
 * [How to configure FLTK in MacOSX ?](How-to-configure-fltk-1.3.4-2-ts-in-macosx-%3F)
+* [More graphical functions, fl_imgtk](https://github.com/rageworx/fl_imgtk)
