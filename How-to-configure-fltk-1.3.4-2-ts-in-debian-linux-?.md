@@ -1,3 +1,5 @@
+# Requirements
+
 * Recommended ibrary dependancy requirements
     1. libxft-dev
     1. libfontconfig1-dev
@@ -11,6 +13,8 @@ sudo apt-get install libxft-dev libfontconfig1-dev libxinerama-dev
 * Rasberry Pi 3 users may need install these before configure and make.
     1. g++ : ```sudo apt-get install g++```
     1. automake : ```sudo apt-get install automake```
+
+# Configure and build on your shell.
 
 * then run ```./configure --with-abiversion=10304```
 * then ```make```
