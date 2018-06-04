@@ -4,6 +4,7 @@
     1. libxft-dev
     1. libfontconfig1-dev
     1. libxinerama-dev
+    1. mesa-common-dev ( OpenGL )
 
 * Easily run this command on your shell.
 ```
