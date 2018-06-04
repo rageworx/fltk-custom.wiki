@@ -20,4 +20,4 @@ sudo apt-get install libxft-dev libfontconfig1-dev libxinerama-dev
 
 * then run ```./configure --with-abiversion=10304```
 * then ```make```
-* then ```make install```
+* then ```sudo make install```
