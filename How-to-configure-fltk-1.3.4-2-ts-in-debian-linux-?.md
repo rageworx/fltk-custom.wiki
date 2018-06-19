@@ -12,6 +12,11 @@
 sudo apt-get install libxft-dev libfontconfig1-dev libxinerama-dev
 ```
 
+* Optionally OpenGL may need, you can install this packages.
+```
+sudo apt-get install libglu1-mesa freeglut3-dev mesa-common-dev
+```
+
 * Rasberry Pi 3 users may need install these before configure and make.
     1. g++ : ```sudo apt-get install g++```
     1. automake : ```sudo apt-get install automake```
