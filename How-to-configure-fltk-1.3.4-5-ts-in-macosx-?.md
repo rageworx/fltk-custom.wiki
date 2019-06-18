@@ -6,7 +6,7 @@ this shell script helps configured to safe for MacOSX dependancies for HPC-GCC i
 If you want to make fltk library has less dependency for libPNG, ligJPEG and zlib, I recommend to modify configMac.sh.
 ```
 EFLAGS="--enable-localjpeg --enable-localzlib --enable-localpng"
-AFLAGS="--with-abiversion=10304"
+AFLAGS="--with-abiversion=10305"
 
 ./configure CC=llvm-gcc CXX=llvm-g++ ${EFLAGS} ${AFLAGS}
 ```
