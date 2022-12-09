@@ -11,8 +11,8 @@
 * More scheme ! 
   1. Currently done for "flat".
   1. May more schemes comes up !
-# See more detailed information here,
-* [Detailed differences](detailed_differences)  
+* See more detailed information here,
+  - [Detailed differences](detailed_differences)  
 
 ## Helpful pages
 * [How to configure FLTK in M-SYS ?](How-to-configure-fltk-1.3.4-5-ts-in-msys-%3F)
