@@ -42,6 +42,35 @@ extern FL_EXPORT Fl_Color fl_message_input_text_color_;
 extern FL_EXPORT Fl_Font fl_message_input_text_font_;
 ```
 
+## Some examples,
+```
+void presetFLTKenv()
+{
+#ifdef _WIN32
+    Fl::set_font( FL_FREE_FONT, convLng );
+#else
+    Fl::set_font( FL_FREE_FONT, FL_HELVETICA );
+#endif
+    Fl_Double_Window::default_xclass( DEF_APP_CLSNAME );
+
+    fl_message_font_ = FL_FREE_FONT;
+    fl_message_size_ = 13;
+    fl_message_label_color_ = 0xEEEEEE00;
+    fl_message_button_label_color_[0] = fl_message_label_color_;
+    fl_message_button_label_color_[1] = fl_message_label_color_;
+    fl_message_button_label_color_[2] = fl_message_label_color_;
+
+    Fl_Tooltip::color( 0x10101000 );
+    Fl_Tooltip::textcolor( 0xFF886600 );
+    Fl_Tooltip::size( 13 );
+    Fl_Tooltip::font( FL_FREE_FONT );
+
+    Fl::set_color( FL_GRAY, 0, 0, 0 );
+
+    Fl::scheme( "flat" );
+}
+```
+
 ## More features for Fl_Spinner.
 * These methods may exported,
 ```
