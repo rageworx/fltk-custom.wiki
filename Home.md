@@ -1,22 +1,16 @@
-# FLTK 1.3.5-2-ts
+# FLTK 1.4.0.9 customized
 
 ## Features 
-* This is a clone of FLTK-1.3.5-2.
+* This is a clone of FLTK-1.4.0
 * Customized for supporting more functions, some different designs.
-* Supporting Visual Studio 2015 project
-* Better comaptiblility for Windows and Mac OS X.
+* Supporting Visual Studio 2015 project or later.
 
-## What is difference from FLTK 1.3.5 ?
+## What is difference from FLTK 1.4.0
 * Supporting some unreachable member as like scroll bar box type, colors.
 * Fixed some uncommon features - fixed color (FL_GREY) box in between of scrolls in Fl_Text_Display(Editor also).
 * More scheme ! 
   1. Currently done for "flat".
   1. May more schemes comes up !
-
-## Supported compiler
-* almost of gcc include MinGW-W64.
-* llvm-gcc for MacOSX ( you can avoid HPC-GCC by using llvm-gcc )
-* Visual Studio 6.0 ( not recommended ! ) to 2015. See folders in 'ide'
 
 ## Helpful pages
 * [How to configure FLTK in M-SYS ?](How-to-configure-fltk-1.3.4-5-ts-in-msys-%3F)
