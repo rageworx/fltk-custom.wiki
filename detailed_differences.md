@@ -53,12 +53,19 @@ void presetFLTKenv()
 #endif
     Fl_Double_Window::default_xclass( DEF_APP_CLSNAME );
 
+    // change fl_message properties, and label, colors.
     fl_message_font_ = FL_FREE_FONT;
     fl_message_size_ = 13;
     fl_message_label_color_ = 0xEEEEEE00;
     fl_message_button_label_color_[0] = fl_message_label_color_;
     fl_message_button_label_color_[1] = fl_message_label_color_;
     fl_message_button_label_color_[2] = fl_message_label_color_;
+
+    // change fl_message_window color, manually.
+    fl_message_window_color_  = 0x10101000;
+    fl_message_button_color_[0] = 0x10103000;
+    fl_message_button_color_[1] = 0x30101000;
+    fl_message_button_color_[2] = fl_darker( fl_message_window_color_ );
 
     Fl_Tooltip::color( 0x10101000 );
     Fl_Tooltip::textcolor( 0xFF886600 );
