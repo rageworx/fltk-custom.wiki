@@ -5,5 +5,5 @@ There's many different ways to configure FLTK with MSYS or MSYS2, but I like to 
 Or modify config64.sh to match up for your system.
 Or just type this,
 ```
-./configure --with-abiversion=10305
+./configure
 ```
