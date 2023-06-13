@@ -23,6 +23,6 @@ sudo apt-get install libglu1-mesa freeglut3-dev mesa-common-dev
 
 # Configure and build on your shell.
 
-* then run ```./configure --with-abiversion=10305```
+* then run ```./configure```
 * then ```make```
 * then ```sudo make install```
