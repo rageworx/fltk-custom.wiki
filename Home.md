@@ -17,5 +17,5 @@
 ## Helpful pages
 * [How to configure FLTK in MSYS2 ?](How-to-configure-fltk-1.4-in-msys-%3F)
 * [How to configure FLTK in macOS ?](How-to-configure-fltk-1.4-in-macOS-%3F)
-* [How to configure FLTK in Debian Linux (Include Raspberry Pi3) ?](How-to-configure-fltk-1.4-in-msys-%3F)
+* [How to configure FLTK in Debian Linux (Include Raspberry Pi3) ?](How-to-configure-fltk-1.4-in-debian-linux-%3F)
 * [More graphical functions, fl_imgtk](https://github.com/rageworx/fl_imgtk)
