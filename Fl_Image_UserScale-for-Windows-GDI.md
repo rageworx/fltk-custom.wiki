@@ -17,13 +17,16 @@ static void scaling_algorithm(Fl_RGB_Scaling algorithm) {scaling_algorithm_ = al
 ## Usage on user application,
 ### Implement callback
 ```
+// This example is using libfl_imgtk, fastest image processing library.
+// you can clone it from https://github.com/rageworx/fl_imgtk
 #include <fl_imgtk.h>
 
+// This is user registered image scaling callback.
+// Fl_RGB_Image** o need to be allocated by user space.
+// And it will discarded in Fl_Image.
+// User only need to resize by w(idth) and h(eight) from source image of 's'.
 void usr_scale(Fl_RGB_Image* s, int x, int y, int w, int h, Fl_RGB_Image** o)
 {
-    printf( "(debug)usr_scale( %p, %d, %d, %d, %d, .. );\n",
-            s, x, y, w, h );
-
     if ( s != NULL )
     {
         *o = fl_imgtk::rescale( s, w, h, fl_imgtk::BICUBIC );
@@ -35,7 +38,8 @@ int main( ... )
     ... 
 #ifdef FLTK_EXT_VERSION
     Fl::scheme( "flat" );
-    
+
+    // User can register user scaling callback with FL_RGB_SCALING_USER.    
     Fl_Image:: scaling_algorithm( FL_RGB_SCALING_USER, usr_scale );
 #endif /// of FLTK_EXT_VERSION
 
