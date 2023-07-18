@@ -31,6 +31,12 @@ void usr_scale(Fl_RGB_Image* s, int x, int y, int w, int h, Fl_RGB_Image** o)
     {
         *o = fl_imgtk::rescale( s, w, h, fl_imgtk::BICUBIC );
     }
+    else
+    if ( *o != NULL ) /// It must be implemented for removing image.
+    {
+        delete *o;
+        *o = NULL;
+    }
 }
 
 int main( ... )
