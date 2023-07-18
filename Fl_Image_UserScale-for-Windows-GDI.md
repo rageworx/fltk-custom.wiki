@@ -48,7 +48,7 @@ void usr_scale(Fl_RGB_Image* s, int x, int y, int w, int h, Fl_RGB_Image** o)
     // It must be implemented for removing image.
     if ( ( *o != NULL ) & ( x == 0 ) & ( y == 0 ) & ( w == 0 ) & ( h == 0 ) )
     {
-        delete *o;
+        delete (Fl_RGB_Image*)*o;
         *o = NULL;
     }
     Fl::unlock();
