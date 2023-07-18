@@ -3,19 +3,27 @@
 * Windows GDI implementation is not supporting RGB/RGBA scaling method by `Fl_Image::scaling_algorithm( FL_RGB_SCALING_BILINEAR );`.
 * `fltk-custom` supports additional callback based user scaling by `Fl_Image:: scaling_algorithm( FL_RGB_SCALING_USER, usr_scale );`
 
+## Required FLTK_EXT_VERSION
+
+* Minimal 10.
+
 ## `Fl_Image_UserScale` callback
+
 ```
 typedef void (Fl_Image_UserScale)(Fl_RGB_Image*, int, int, int, int, Fl_RGB_Image**);
 typedef Fl_Image_UserScale* Fl_Image_UserScale_p; // needed for BORLAND
 ```
 
 ## `Fl_Image::scaling_algorithm()`
+
 ```
 static void scaling_algorithm(Fl_RGB_Scaling algorithm) {scaling_algorithm_ = algorithm; }
 ```
 
 ## Usage on user application,
+
 ### Implement callback
+
 ```
 // This example is using libfl_imgtk, fastest image processing library.
 // you can clone it from https://github.com/rageworx/fl_imgtk
@@ -59,7 +67,9 @@ int main( ... )
     ... 
 #ifdef FLTK_EXT_VERSION
     Fl::scheme( "flat" );
+#endif /// of FLTK_EXT_VERSION
 
+#if(FLTK_EXT_VERSION>=10)
     // User can register user scaling callback with FL_RGB_SCALING_USER.    
     Fl_Image:: scaling_algorithm( FL_RGB_SCALING_USER, usr_scale );
 #endif /// of FLTK_EXT_VERSION
