@@ -28,10 +28,21 @@ static void scaling_algorithm(Fl_RGB_Scaling algorithm) {scaling_algorithm_ = al
 // And `o` need to removed by user side when `s==NULL` and x,y,w,h == 0 but `*o` is not NULL.
 void usr_scale(Fl_RGB_Image* s, int x, int y, int w, int h, Fl_RGB_Image** o)
 {
-    // Using fl_imgtk fastes rescaling method here.
+    Fl::lock();
+    // Using fl_imgtk fast rescaling method here.
     if ( ( s != NULL ) & ( w > 0 ) & ( h > 0 ) )
     {
-        *o = fl_imgtk::rescale( s, w, h, fl_imgtk::BICUBIC );
+        if ( s->array != NULL )
+        {
+            // To rescale in safe way, some Fl_RGB_Image like from SVG, need to
+            // check with data_w() and data_h().
+            Fl_RGB_Image* tmpi = (Fl_RGB_Image*)s->copy( s->data_w(), s->data_h() );
+            if ( tmpi != NULL )
+            {
+                *o = fl_imgtk::rescale( tmpi, w, h, fl_imgtk::BICUBIC );
+            }
+            delete tmpi;
+        }
     }
     else
     // It must be implemented for removing image.
@@ -40,6 +51,7 @@ void usr_scale(Fl_RGB_Image* s, int x, int y, int w, int h, Fl_RGB_Image** o)
         delete *o;
         *o = NULL;
     }
+    Fl::unlock();
 }
 
 int main( ... )
