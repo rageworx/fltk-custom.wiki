@@ -25,14 +25,17 @@ static void scaling_algorithm(Fl_RGB_Scaling algorithm) {scaling_algorithm_ = al
 // Fl_RGB_Image** o need to be allocated by user space.
 // And it will discarded in Fl_Image.
 // User only need to resize by w(idth) and h(eight) from source image of 's'.
+// And `o` need to removed by user side when `s==NULL` and x,y,w,h == 0 but `*o` is not NULL.
 void usr_scale(Fl_RGB_Image* s, int x, int y, int w, int h, Fl_RGB_Image** o)
 {
-    if ( s != NULL )
+    // Using fl_imgtk fastes rescaling method here.
+    if ( ( s != NULL ) & ( w > 0 ) & ( h > 0 ) )
     {
         *o = fl_imgtk::rescale( s, w, h, fl_imgtk::BICUBIC );
     }
     else
-    if ( *o != NULL ) /// It must be implemented for removing image.
+    // It must be implemented for removing image.
+    if ( ( *o != NULL ) & ( x == 0 ) & ( y == 0 ) & ( w == 0 ) & ( h == 0 ) )
     {
         delete *o;
         *o = NULL;
